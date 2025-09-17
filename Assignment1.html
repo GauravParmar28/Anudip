@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Explore: Tourist Places · Festivals · UNESCO Sites</title>
+</head>
+<body>
+  <header>
+    <h1>Explore India — Tourist Places · Festivals · UNESCO Sites</h1>
+    <p>A simple, single-file demo page combining tags for places, festivals and heritage sites. Use the search and filters to explore.</p>
+    <div>
+      <input id="q" type="text" placeholder="Search by name, state or tag (e.g. Rajasthan, Onam, UNESCO)" />
+      <select id="category">
+        <option value="all">All categories</option>
+        <option value="tourist">Tourist Places</option>
+        <option value="festival">Festivals</option>
+        <option value="unesco">UNESCO Sites</option>
+      </select>
+      <select id="statefilter">
+        <option value="any">All states</option>
+        <option>Rajasthan</option>
+        <option>Kerala</option>
+        <option>Nagaland</option>
+        <option>Uttar Pradesh</option>
+        <option>Gujarat</option>
+        <option>West Bengal</option>
+      </select>
+      <button id="reset">Reset</button>
+    </div>
+  </header>
+
+  <main>
+    <h2>Quick filters</h2>
+    <div id="quickFilters">
+      <span class="chip" data-tag="heritage">Heritage</span>
+      <span class="chip" data-tag="beach">Beach</span>
+      <span class="chip" data-tag="mountain">Mountain</span>
+      <span class="chip" data-tag="religious">Religious</span>
+      <span class="chip" data-tag="festival">Festival</span>
+      <span class="chip" data-tag="wildlife">Wildlife</span>
+    </div>
+
+    <h2>Results</h2>
+    <div id="cards">
+      <article class="card" data-category="tourist" data-state="Rajasthan" data-tags="palace,heritage,desert">
+        <h3>Hawa Mahal (Jaipur)</h3>
+        <p>State: Rajasthan · Category: Tourist Place</p>
+        <p>The iconic "Palace of Winds" — a pink sandstone façade built in 1799.</p>
+        <p>Tags: heritage, palace, desert</p>
+      </article>
+
+      <article class="card" data-category="festival" data-state="Kerala" data-tags="harvest,regional,traditional,festival">
+        <h3>Onam (Kerala)</h3>
+        <p>State: Kerala · Category: Festival</p>
+        <p>A major harvest festival celebrated with floral art (pookalam), boat races and feasts.</p>
+        <p>Tags: festival, harvest, traditional</p>
+      </article>
+
+      <article class="card" data-category="unesco" data-state="Uttar Pradesh" data-tags="heritage,monument,unesco">
+        <h3>Taj Mahal (Agra)</h3>
+        <p>State: Uttar Pradesh · Category: UNESCO World Heritage Site</p>
+        <p>The 17th-century white marble mausoleum — UNESCO World Heritage Site and symbol of India.</p>
+        <p>Tags: UNESCO, heritage, monument</p>
+      </article>
+
+      <article class="card" data-category="festival" data-state="Rajasthan" data-tags="fair,traditional,festival">
+        <h3>Pushkar Camel Fair</h3>
+        <p>State: Rajasthan · Category: Festival</p>
+        <p>An annual livestock fair with cultural events, competitions and large camel markets.</p>
+        <p>Tags: festival, fair</p>
+      </article>
+
+      <article class="card" data-category="tourist" data-state="Nagaland" data-tags="tribal,festival,heritage">
+        <h3>Hornbill Festival (Nagaland)</h3>
+        <p>State: Nagaland · Category: Festival / Cultural</p>
+        <p>A celebration of Naga culture with music, dance and traditional games, held every December.</p>
+        <p>Tags: festival, tribal</p>
+      </article>
+
+      <article class="card" data-category="unesco" data-state="West Bengal" data-tags="delta,worldheritage,ecosystem">
+        <h3>Sundarbans National Park</h3>
+        <p>State: West Bengal · Category: UNESCO World Heritage Site</p>
+        <p>Largest mangrove forest and home to the Bengal tiger — UNESCO-listed for ecology and biodiversity.</p>
+        <p>Tags: UNESCO, wildlife, ecosystem</p>
+      </article>
+
+      <article class="card" data-category="tourist" data-state="Gujarat" data-tags="salt,festival,heritage">
+        <h3>Rann of Kutch & Rann Utsav</h3>
+        <p>State: Gujarat · Category: Tourist Place / Festival season</p>
+        <p>White salt desert famed for seasonal festivals and cultural fairs during winter months.</p>
+        <p>Tags: desert, festival</p>
+      </article>
+
+      <article class="card" data-category="tourist" data-state="Your State" data-tags="placeholder,add">
+        <h3>Replace this with a tourist place in your state</h3>
+        <p>State: Your State · Category: Tourist Place</p>
+        <p>Quick note: edit this HTML file and duplicate a card to add more places, festivals or UNESCO sites.</p>
+        <p>Tags: add, placeholder</p>
+      </article>
+    </div>
+
+    <h2>Legend & How to use</h2>
+    <ul>
+      <li>Cards are tagged with data-category (tourist, festival, unesco), data-state, and data-tags (comma-separated). Use search and filters to narrow results.</li>
+      <li>Click any quick filter chip or any tag in a card to filter by that tag. Use Reset to clear filters.</li>
+      <li>You can safely copy this file, edit the sample cards, and add your own details.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>Made for learning: combine tags, states, categories and simple UI to explore places & festivals. Edit to personalize.</p>
+  </footer>
+
+  <script>
+    const q = document.getElementById('q');
+    const category = document.getElementById('category');
+    const statefilter = document.getElementById('statefilter');
+    const reset = document.ge
+    
